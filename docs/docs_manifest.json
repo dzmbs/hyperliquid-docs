@@ -783,8 +783,8 @@
     "trading/hyperps.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/hyperps",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/hyperps.md",
-      "hash": "40bbce46c20379ad926a4ca97db6901a8560ece8cb66101349f5079e5c4044c8",
-      "last_updated": "2026-11-24T02:05:48.880111"
+      "hash": "65caec0de97d5c66609177a5765557c913c683f36a77bf71b52cfa511c2d104e",
+      "last_updated": "2026-12-01T15:30:08.181731"
     },
     "trading/index-perpetual-contracts.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/index-perpetual-contracts",
@@ -902,14 +902,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2026-11-30T22:16:51.017950",
-    "duration_seconds": 106.071812,
+    "completed_at": "2026-12-01T15:30:19.800961",
+    "duration_seconds": 92.159119,
     "pages_discovered": 150,
     "pages_fetched": 150,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2026-11-30T22:16:51.017969",
+  "last_updated": "2026-12-01T15:30:19.800982",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",

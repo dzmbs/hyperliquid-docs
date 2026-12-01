@@ -12,7 +12,7 @@ When trading hyperps, funding rates are very important to consider. If there is 
 
 ### Conversion to vanilla perps
 
-For a hyperp tracking ABC, shortly after when ABC/USDT is listed on Binance, OKX, or Bybit spot trading, ABC-USD will convert to a normal ABC-USD perp.
+For a hyperp tracking ABC, shortly after when ABC/USDT is listed on Binance, OKX, or Bybit spot trading, or three independent component exchanges in the spot oracle price, ABC-USD will convert to a normal ABC-USD perp.
 
 ### Hyperp mechanism details
 
