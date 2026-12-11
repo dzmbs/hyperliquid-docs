@@ -5,7 +5,7 @@
 Here are the guides in this section:
 
 {% content-ref url="/pages/ZD2l4FZVBoGO5OYdD93z" %}
-[Deposited USDC](https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-usdc.md)
+[Deposited USDC or USDT](https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-usdc-or-usdt.md)
 {% endcontent-ref %}
 
 {% content-ref url="/pages/4qkCsASxUrY4vLcLv7mC" %}

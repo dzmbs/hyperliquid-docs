@@ -315,8 +315,8 @@
     "hypercore/oracle.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/oracle",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/oracle.md",
-      "hash": "94d45842c77cefc651e3ed621c161a7ba749ebbf46a8fc361549fb5f851034f3",
-      "last_updated": "2026-11-24T02:04:58.802800"
+      "hash": "6745bc3c12f9d52d9e99397b960d72fab63a1b34cfff38ccc135805f14199b0b",
+      "last_updated": "2026-12-11T05:39:25.911815"
     },
     "hypercore/order-book.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/order-book",
@@ -531,8 +531,8 @@
     "support/faq/deposit-or-transfer-issues-missing-lost.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost.md",
-      "hash": "1610d14362f9c28dc6cb5e6a7600e0864b8a66040b14cdc0e29060ea58cfc200",
-      "last_updated": "2026-11-24T02:05:21.810137"
+      "hash": "bb781a1c7f75c8fd67a957c5324b43e24b9267f8fb0a70b7395a7d44fe39305b",
+      "last_updated": "2026-12-11T05:39:45.820489"
     },
     "support/faq/deposit-or-transfer-issues-missing-lost/deposited-fiat.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-fiat",
@@ -540,11 +540,11 @@
       "hash": "75a19e2d85b61dee8aaa70f6c2d5b884ee6753fb175bf459ea30cb4188e9174c",
       "last_updated": "2026-11-24T02:05:22.464482"
     },
-    "support/faq/deposit-or-transfer-issues-missing-lost/deposited-usdc.md": {
-      "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-usdc",
-      "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-usdc.md",
-      "hash": "48abcf64491eda5f818f9f53ec13edacf33fb30ce08fb6371939c78f183a6ed5",
-      "last_updated": "2026-11-24T02:05:23.120292"
+    "support/faq/deposit-or-transfer-issues-missing-lost/deposited-usdc-or-usdt.md": {
+      "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-usdc-or-usdt",
+      "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-usdc-or-usdt.md",
+      "hash": "d200a5f61360e8cc66f3870ea6b52c53f92d7a9915c01636e3e2593e7d9ef2ea",
+      "last_updated": "2026-12-11T05:39:46.925249"
     },
     "support/faq/deposit-or-transfer-issues-missing-lost/deposited-via-avalanche-network.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-via-avalanche-network",
@@ -902,14 +902,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2026-12-10T09:19:25.797060",
-    "duration_seconds": 96.389786,
+    "completed_at": "2026-12-11T05:40:19.634265",
+    "duration_seconds": 84.229908,
     "pages_discovered": 150,
     "pages_fetched": 150,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2026-12-10T09:19:25.797075",
+  "last_updated": "2026-12-11T05:40:19.634282",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",
