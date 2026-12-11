@@ -849,8 +849,8 @@
     "trading/portfolio-margin.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/portfolio-margin",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/portfolio-margin.md",
-      "hash": "7db37828a235add8e7a85ab8831322022260aa052f18b1a3e6a3da570bbb9e1a",
-      "last_updated": "2026-11-24T02:05:55.666910"
+      "hash": "071ec41015dd172a0a60e8eca7485450567c5572bd1a00ae3d99d2fbaab18108",
+      "last_updated": "2026-12-11T23:09:39.794034"
     },
     "trading/robust-price-indices.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/robust-price-indices",
@@ -902,14 +902,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2026-12-11T05:40:19.634265",
-    "duration_seconds": 84.229908,
+    "completed_at": "2026-12-11T23:09:44.236735",
+    "duration_seconds": 85.416764,
     "pages_discovered": 150,
     "pages_fetched": 150,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2026-12-11T05:40:19.634282",
+  "last_updated": "2026-12-11T23:09:44.236751",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",
