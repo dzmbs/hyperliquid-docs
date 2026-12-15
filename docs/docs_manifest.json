@@ -267,8 +267,8 @@
     "for-developers/nodes/foundation-non-validating-node-for-infra-providers.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/nodes/foundation-non-validating-node-for-infra-providers",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/nodes/foundation-non-validating-node-for-infra-providers.md",
-      "hash": "8dbf46f221ebeabb0fa5323ffe059e691f728bced6f2c7cd719e5ff63b831e95",
-      "last_updated": "2026-11-24T02:04:54.075188"
+      "hash": "cf5ab00061cbc07adb4da66645807ac6a32fdf6b139b79b6b94d08a1fc017281",
+      "last_updated": "2026-12-15T11:55:40.722885"
     },
     "for-developers/nodes/l1-data-schemas.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/nodes/l1-data-schemas",
@@ -902,14 +902,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2026-12-14T13:32:58.857650",
-    "duration_seconds": 95.865153,
+    "completed_at": "2026-12-15T11:56:37.790512",
+    "duration_seconds": 82.847314,
     "pages_discovered": 150,
     "pages_fetched": 150,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2026-12-14T13:32:58.857666",
+  "last_updated": "2026-12-15T11:56:37.790526",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",
