@@ -99,8 +99,8 @@
     "for-developers/api/hip-3-deployer-actions.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/hip-3-deployer-actions",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/hip-3-deployer-actions.md",
-      "hash": "3d8a1602c126b18bce6ce6d85f345f4bc3564720702c842bfdff8aeac1f0b132",
-      "last_updated": "2026-12-03T17:11:48.264586"
+      "hash": "60c4fac2307aae37342068364ab681bb57c767e4986ab55940e54a6082cca718",
+      "last_updated": "2026-12-16T16:57:31.953740"
     },
     "for-developers/api/hip-3-deployer-actions-1.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/hip-3-deployer-actions-1",
@@ -159,8 +159,8 @@
     "for-developers/api/rate-limits-and-user-limits.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits.md",
-      "hash": "5ddc6fc858eaa7ada57fb90ebba434be9e6ed2f459ce68b9f840a6f1ada04675",
-      "last_updated": "2026-11-24T02:04:42.743209"
+      "hash": "4ff65186056bcee8cacccb731cc1892b692e329d8a33be559f60061c0fcdd49d",
+      "last_updated": "2026-12-16T16:57:38.202078"
     },
     "for-developers/api/signing.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/signing",
@@ -543,8 +543,8 @@
     "support/faq/deposit-or-transfer-issues-missing-lost/deposited-usdc-or-usdt.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-usdc-or-usdt",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-usdc-or-usdt.md",
-      "hash": "d200a5f61360e8cc66f3870ea6b52c53f92d7a9915c01636e3e2593e7d9ef2ea",
-      "last_updated": "2026-12-11T05:39:46.925249"
+      "hash": "034999917099c068d42c6d2599d729afda8b877a2f246e278da70ab1d1585f9a",
+      "last_updated": "2026-12-16T16:58:19.553113"
     },
     "support/faq/deposit-or-transfer-issues-missing-lost/deposited-via-avalanche-network.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-via-avalanche-network",
@@ -585,8 +585,14 @@
     "support/faq/deposit-or-transfer-issues-missing-lost/deposited-via-solana-network.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-via-solana-network",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-via-solana-network.md",
-      "hash": "f5646ae7764bcaf7f4e6f8c212be8ef546723527758a3bf1ce977d8f0af0b7c5",
-      "last_updated": "2026-11-24T02:05:27.692650"
+      "hash": "d7ae6c8acb18f1033f2e07477aef38b8b5af9115e0feae99f213767248de8bd2",
+      "last_updated": "2026-12-16T16:58:24.274600"
+    },
+    "support/faq/deposit-or-transfer-issues-missing-lost/deposited-via-zcash-network.md": {
+      "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-via-zcash-network",
+      "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/deposited-via-zcash-network.md",
+      "hash": "90b1745cdea3f95b76d05feddbb9fe1585787302f6f43a5b85f258bff9730f9f",
+      "last_updated": "2026-12-16T16:58:24.951550"
     },
     "support/faq/deposit-or-transfer-issues-missing-lost/transfer-or-deposit-to-usdc-perps-missing.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/deposit-or-transfer-issues-missing-lost/transfer-or-deposit-to-usdc-perps-missing",
@@ -902,14 +908,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2026-12-16T05:49:31.769106",
-    "duration_seconds": 105.603534,
-    "pages_discovered": 150,
-    "pages_fetched": 150,
+    "completed_at": "2026-12-16T16:58:59.191309",
+    "duration_seconds": 99.777281,
+    "pages_discovered": 151,
+    "pages_fetched": 151,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2026-12-16T05:49:31.769122",
+  "last_updated": "2026-12-16T16:58:59.191331",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",

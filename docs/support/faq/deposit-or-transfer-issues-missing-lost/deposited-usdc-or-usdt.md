@@ -11,7 +11,7 @@ USDT deposits, as well as USDC deposits on Base, BNB, Ethereum, and Polygon, may
 Deposits not showing up:
 
 * Wrong deposit: If you deposited an unsupported asset or used an unsupported network, your funds are automatically redirected to your email wallet within 10 minutes.
-* Deposited below 5 USDC/USDT: Your funds will not be credited and are automatically redirected to your email wallet. Deposits below 1 USDC are lost.
+* Deposited below the minimum: The minimum deposit amount is a) 5 USDC on Arbitrum, Base, and Polygon and b) 10 USDC on Ethereum. Below this limit, your funds will not be credited, and are automatically redirected to your Privy email wallet. Deposits below 1 USDC are lost.
 * In both cases, you can retrieve the funds from your email wallet by following the steps here: <https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/export-your-email-wallet>
 * If you have any questions, reach out to Across support at <https://across.to/>.
 
