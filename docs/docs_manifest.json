@@ -195,8 +195,8 @@
     "for-developers/api/websocket/subscriptions.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/websocket/subscriptions",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/websocket/subscriptions.md",
-      "hash": "eb3db0eea4d80145298a4d7f59cc0ed5b30fc932e61423c4efc548428f2e4a6a",
-      "last_updated": "2026-11-24T02:04:46.363321"
+      "hash": "c4cea7564200d73225dca03aca50bca203fab23a44aeced559614631b2b500fa",
+      "last_updated": "2026-12-17T05:27:16.401536"
     },
     "for-developers/api/websocket/timeouts-and-heartbeats.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/websocket/timeouts-and-heartbeats",
@@ -908,14 +908,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2026-12-16T23:55:48.057914",
-    "duration_seconds": 89.155641,
+    "completed_at": "2026-12-17T05:28:31.579088",
+    "duration_seconds": 97.414382,
     "pages_discovered": 151,
     "pages_fetched": 151,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2026-12-16T23:55:48.057929",
+  "last_updated": "2026-12-17T05:28:31.579110",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",

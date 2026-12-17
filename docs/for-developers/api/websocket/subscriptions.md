@@ -524,13 +524,20 @@ type WsLedgerUpdate =
   | WsInternalTransfer
   | WsSubAccountTransfer
   | WsLedgerLiquidation
+  | WsVaultCreate
   | WsVaultDelta
   | WsVaultWithdrawal
   | WsVaultLeaderCommission
   | WsSpotTransfer
   | WsAccountClassTransfer
   | WsSpotGenesis
-  | WsRewardsClaim;
+  | WsRewardsClaim
+  | WsSend
+  | WsCStakingTransfer
+  | WsBorrowLend
+  | WsHip3LiquidatorTransfer
+  | WsGasPayment
+  | WsReserveRequestWeight;
 
 interface WsDeposit {
   type: "deposit";
@@ -561,6 +568,7 @@ interface WsSubAccountTransfer {
 
 interface WsLedgerLiquidation {
   type: "liquidation";
+  liquidatedNtlPos: string;
   // NOTE: for isolated positions this is the isolated account value
   accountValue: string;
   leverageType: "Cross" | "Isolated";
@@ -572,8 +580,15 @@ interface LiquidatedPosition {
   szi: string;
 }
 
+interface WsVaultCreate {
+  type: "vaultCreate";
+  vault: string;
+  usdc: string;
+  fee: string;
+}
+
 interface WsVaultDelta {
-  type: "vaultCreate" | "vaultDeposit" | "vaultDistribution";
+  type: "vaultDeposit" | "vaultDistribution";
   vault: string;
   usdc: string;
 }
@@ -595,7 +610,7 @@ interface WsVaultLeaderCommission {
   usdc: string;
 }
 
-interface WsSpotTransfer = {
+interface WsSpotTransfer {
   type: "spotTransfer";
   token: string;
   amount: string;
@@ -603,23 +618,76 @@ interface WsSpotTransfer = {
   user: string;
   destination: string;
   fee: string;
+  nativeTokenFee: string;
+  nonce: number | null;
+  feeToken: string;
 }
 
-interface WsAccountClassTransfer = {
+interface WsAccountClassTransfer {
   type: "accountClassTransfer";
   usdc: string;
   toPerp: boolean;
 }
 
-interface WsSpotGenesis = {
+interface WsSpotGenesis {
   type: "spotGenesis";
   token: string;
   amount: string;
 }
 
-interface WsRewardsClaim = {
+interface WsRewardsClaim {
   type: "rewardsClaim";
   amount: string;
+  token: string;
+}
+
+interface WsSend {
+  type: "send";
+  user: string;
+  destination: string;
+  sourceDex: string;
+  destinationDex: string;
+  token: string;
+  amount: string;
+  usdcValue: string;
+  fee: string;
+  nativeTokenFee: string;
+  nonce: number;
+  feeToken: string;
+}
+
+interface WsCStakingTransfer {
+  type: "cStakingTransfer";
+  token: string;
+  amount: string;
+  isDeposit: boolean;
+}
+
+interface WsBorrowLend {
+  type: "borrowLend";
+  token: string;
+  operation: "borrow" | "supply" | "repay" | "withdraw";
+  amount: string;
+  interestAmount: string;
+}
+
+interface WsHip3LiquidatorTransfer {
+  type: "hip3LiquidatorDeposit" | "hip3LiquidatorWithdraw";
+  dex: string;
+  amount: string;
+  token: string;
+}
+
+interface WsGasPayment {
+  type: "accountActivationGas" | "deployGasAuction" | "gossipPriorityGasAuction";
+  token: string;
+  amount: string;
+}
+
+interface WsReserveRequestWeight {
+  type: "reserveRequestWeight";
+  weight: number;
+  usdc: string;
 }
 ```
 
