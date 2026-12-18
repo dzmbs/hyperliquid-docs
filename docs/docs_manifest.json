@@ -159,8 +159,8 @@
     "for-developers/api/rate-limits-and-user-limits.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits.md",
-      "hash": "4ff65186056bcee8cacccb731cc1892b692e329d8a33be559f60061c0fcdd49d",
-      "last_updated": "2026-12-16T16:57:38.202078"
+      "hash": "e137322c6855545159bb8a6d6fe87ba9baa540f64ea43f48ff990d1d37618f34",
+      "last_updated": "2026-12-18T17:35:27.615998"
     },
     "for-developers/api/signing.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/signing",
@@ -453,14 +453,14 @@
     "onboarding/how-to-start-trading.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-start-trading",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-start-trading.md",
-      "hash": "f7f3859d47bf318ebeffdf5c91aa4c200e109fcd28a81dec26d90ec013455d72",
-      "last_updated": "2026-11-24T02:05:13.113340"
+      "hash": "627832fb88afcd7fe22ca277079463de33f1add5739a205a2bddded16d06f9e2",
+      "last_updated": "2026-12-18T17:36:02.914455"
     },
     "onboarding/how-to-use-the-hyperevm.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-use-the-hyperevm",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-use-the-hyperevm.md",
-      "hash": "62c580989a43742d91ff0b0d146afb572348ee4285b0301afb271a6dbf34a3ec",
-      "last_updated": "2026-11-24T02:05:13.728722"
+      "hash": "f5fe6c4ca0315c10c54fc655ef66626fdcd88295f62e47f4056e19081a379925",
+      "last_updated": "2026-12-18T17:36:03.595107"
     },
     "onboarding/testnet-faucet.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/testnet-faucet",
@@ -908,14 +908,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2026-12-18T09:21:50.579565",
-    "duration_seconds": 99.124561,
+    "completed_at": "2026-12-18T17:36:56.715104",
+    "duration_seconds": 111.001331,
     "pages_discovered": 151,
     "pages_fetched": 151,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2026-12-18T09:21:50.579589",
+  "last_updated": "2026-12-18T17:36:56.715120",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",

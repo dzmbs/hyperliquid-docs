@@ -39,7 +39,7 @@ Sending from the HyperEVM to your Spot balances costs gas in HYPE on the HyperEV
 
 Various teams are building applications, tooling, etc. on the HyperEVM. There are many community initiatives to track new releases on the HyperEVM, including:
 
-<https://www.hypurr.co/ecosystem-projects>, <https://data.asxn.xyz/dashboard/hyperliquid-ecosystem>, <https://hl.eco/>, and the #hyperevm-eco channel in <https://discord.gg/hyperliquid>&#x20;
+<https://www.hypurr.co/ecosystem-projects>, <https://hyperscreener.asxn.xyz/ecosystem>, <https://hl.eco/>, and the #hyperevm-eco channel in <https://discord.gg/hyperliquid>&#x20;
 
 ### How does the HyperEVM interact with the rest of the Hyperliquid blockchain?&#x20;
 
@@ -63,9 +63,7 @@ There are many different bridges / swaps, including:&#x20;
 * DeBridge: [https://app.debridge.finance/](https://app.debridge.finance/?inputChain=1\&outputChain=999\&inputCurrency=\&outputCurrency=\&dlnMode=simple)
 * Gas.zip: <https://www.gas.zip/>
 * Jumper: <https://jumper.exchange/>
-* Cortex for HYPE: <https://cortexprotocol.com/agent?q=buy%20hype>
 * Garden for BTC: <https://app.garden.finance/>&#x20;
-* Mintify for ETH: <https://mintify.xyz/crypto>
 * USDT0 for USDT0: <https://usdt0.to/transfer>
 * Stargate for USDe: <https://stargate.finance/bridge?srcChain=ethereum&srcToken=0x4c9EDD5852cd905f086C759E8383e09bff1E68B3&dstChain=hyperliquid&dstToken=0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34>
 
