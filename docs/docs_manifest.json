@@ -99,8 +99,8 @@
     "for-developers/api/hip-3-deployer-actions.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/hip-3-deployer-actions",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/hip-3-deployer-actions.md",
-      "hash": "60c4fac2307aae37342068364ab681bb57c767e4986ab55940e54a6082cca718",
-      "last_updated": "2026-12-16T16:57:31.953740"
+      "hash": "8f53b75c0ef8ebb9dfa33e43e9849715e669b2690300161bffb486974dda165e",
+      "last_updated": "2026-12-18T09:20:24.198338"
     },
     "for-developers/api/hip-3-deployer-actions-1.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/hip-3-deployer-actions-1",
@@ -908,14 +908,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2026-12-18T00:21:47.988594",
-    "duration_seconds": 102.221328,
+    "completed_at": "2026-12-18T09:21:50.579565",
+    "duration_seconds": 99.124561,
     "pages_discovered": 151,
     "pages_fetched": 151,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2026-12-18T00:21:47.988610",
+  "last_updated": "2026-12-18T09:21:50.579589",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",
