@@ -457,7 +457,7 @@ Each grant only covers its own operation. For example, the `modifyApproval` gran
 
 ### User star state
 
-The `userStarState` info request returns a user's approval state on every HIP-3\* venue where the user has been approved. The state is `null` on venues that have since removed the user's approval. The whole response is `null` for users that are restricted to non-HIP-3\* assets. Sub-accounts and vaults report the state of their master account or vault leader.
+The `userStarState` info request returns a user's approval state on every HIP-3\* venue where the user has been approved. The state is `null` on venues that have since removed the user's approval. The whole response is `null` for users that are restricted from trading HIP-3\* assets. Sub-accounts and vaults report the state of their master account or vault leader.
 
 ```json
 { "type": "userStarState", "user": "0xUSER_A" }
