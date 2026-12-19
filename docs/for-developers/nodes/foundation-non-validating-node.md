@@ -8,7 +8,9 @@ The Hyper Foundation runs a non-validating node to provide reliable, low latency
 
 The Foundation non-validating node is made available on a best-efforts basis to support access to publicly available data on the Hyperliquid blockchain. No guarantees are made regarding availability, latency, performance, or data completeness, and the node should not be relied upon as a sole or authoritative source of data for any trading or time-sensitive activity. Users connecting to the Foundation non-validating node are solely responsible for verifying any data received and for operating their own infrastructure if needed. Access may be modified, rate-limited, or discontinued at any time without notice.
 
-The Foundation non-validating node runs in apne1-az1 on AWS.
+The Foundation operates an additional node at `54.249.186.83` which is open to all read gossip priority auction winners in the past hour. This node should have similar performance properties as the other Foundation node, but does not have staking or maker volume requirements.
+
+The Foundation non-validating nodes run in apne1-az1 on AWS.
 
 ### Potential use cases
 
