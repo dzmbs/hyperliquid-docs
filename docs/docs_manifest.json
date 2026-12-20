@@ -78,6 +78,12 @@
       "hash": "3f85c25f36c07a6c1f5ca27e989e444bfe8df5044e73a345f7a132a8dafdc6d9",
       "last_updated": "2026-11-24T02:04:34.010771"
     },
+    "for-developers/api/core-endpoint.md": {
+      "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/core-endpoint",
+      "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/core-endpoint.md",
+      "hash": "d60fdd73af232d11160bf79c6355305eed24edbef4318e8743568ab3bd903b98",
+      "last_updated": "2026-12-20T17:05:31.922044"
+    },
     "for-developers/api/deploying-hip-1-and-hip-2-assets.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/deploying-hip-1-and-hip-2-assets",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/deploying-hip-1-and-hip-2-assets.md",
@@ -93,8 +99,8 @@
     "for-developers/api/exchange-endpoint.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/exchange-endpoint",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/exchange-endpoint.md",
-      "hash": "812ecf7e87ec0470428faa824ab74581907e228c317ff5beb6ef96177ab773ed",
-      "last_updated": "2026-11-24T02:04:35.893618"
+      "hash": "1783ed270573db1058b0fd731c3c29101d7fa8d979ae33ee8bd24d7e2f19703b",
+      "last_updated": "2026-12-20T17:05:33.761014"
     },
     "for-developers/api/hip-3-deployer-actions.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/hip-3-deployer-actions",
@@ -111,8 +117,8 @@
     "for-developers/api/info-endpoint.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint.md",
-      "hash": "eb109e17003dd00c36cbdfd3afe58cdc649224b450180f331a9a07ea6f412b10",
-      "last_updated": "2026-11-24T02:04:38.442554"
+      "hash": "801e9ddf5212f2844284f8424d1bd93bf1842b8a110ce619401b4e492a331955",
+      "last_updated": "2026-12-20T17:05:35.558849"
     },
     "for-developers/api/info-endpoint/perpetuals.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
@@ -902,14 +908,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2026-12-20T11:54:37.059182",
-    "duration_seconds": 83.540549,
-    "pages_discovered": 150,
-    "pages_fetched": 150,
+    "completed_at": "2026-12-20T17:06:57.711368",
+    "duration_seconds": 96.3241,
+    "pages_discovered": 151,
+    "pages_fetched": 151,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2026-12-20T11:54:37.059202",
+  "last_updated": "2026-12-20T17:06:57.711390",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",

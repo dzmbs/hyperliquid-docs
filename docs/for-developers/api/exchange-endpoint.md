@@ -2,6 +2,8 @@
 
 # Exchange endpoint
 
+## Exchange endpoint
+
 The exchange endpoint is used to interact with and trade on the Hyperliquid chain. See the Python SDK for code to generate signatures for these requests.
 
 ### Asset
@@ -179,7 +181,7 @@ Client Order ID (cloid) is an optional 128 bit hex string, e.g. `0x1234567890abc
 {% endtab %}
 {% endtabs %}
 
-Both `cancel` and `cancelByCloid` actions include an optional `fast` flag, encoded as `f` in the action. Orders with `f: true` are rejected if they refer to trigger orders. Currently `fast` has no other effect. In a future network upgrade, cancel actions will be prioritized in the mempool if and only if `fast = true`.
+Both `cancel` and `cancelByCloid` actions include an optional `fast` flag, encoded as `f` in the action. Orders with `f: true` are rejected if they refer to trigger orders. Cancel actions are prioritized in the mempool if and only if `fast = true`.
 
 Note that `f` must be skipped if false, i.e. actions hashed with `f: false` will be rejected.
 
