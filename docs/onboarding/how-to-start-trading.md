@@ -21,10 +21,11 @@ If you choose to use a normal defi wallet, you need: &#x20;
 There are many different interfaces and apps you can use, including
 
 * [Fomo](https://fomo.family/) (web, iOS, Android)
-* [Hyperdash](https://hyperdash.com/) (web)
 * [MetaMask](https://metamask.io/) (iOS, Android)
 * [Phantom](https://phantom.com/) (iOS, Android)
 * [Trust Wallet](https://trustwallet.com/) (iOS, Android)
+* [Borsa](https://borsa.xyz/) (web)&#x20;
+* [Hyperdash](https://hyperdash.com/) (web)
 * [app.hyperliquid.xyz](https://app.hyperliquid.xyz/trade) (web)
 
 If you choose to log in to app.hyperliquid.xyz with email:&#x20;

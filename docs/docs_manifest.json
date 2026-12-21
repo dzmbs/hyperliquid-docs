@@ -51,8 +51,8 @@
     "builder-tools/hypercore-tools.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/builder-tools/hypercore-tools",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/builder-tools/hypercore-tools.md",
-      "hash": "9c96aa172e72dda408cf88d1c123693781245afe4d8ae9ddbffea5b8dc5b21fc",
-      "last_updated": "2026-11-24T02:04:31.404168"
+      "hash": "5b852fa6ec3277568b0bacebc31abb8f72c4b1f845655d9a5205485789ca6609",
+      "last_updated": "2026-12-21T14:46:22.838502"
     },
     "builder-tools/hyperevm-tools.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/builder-tools/hyperevm-tools",
@@ -453,8 +453,8 @@
     "onboarding/how-to-start-trading.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-start-trading",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-start-trading.md",
-      "hash": "627832fb88afcd7fe22ca277079463de33f1add5739a205a2bddded16d06f9e2",
-      "last_updated": "2026-12-18T17:36:02.914455"
+      "hash": "96459a2b593d0b692d2e26bf82591c2d9a6111f759242e805b208b4e76b06db0",
+      "last_updated": "2026-12-21T14:47:06.373944"
     },
     "onboarding/how-to-use-the-hyperevm.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-use-the-hyperevm",
@@ -908,14 +908,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2026-12-21T04:59:46.236499",
-    "duration_seconds": 86.57471,
+    "completed_at": "2026-12-21T14:47:55.088850",
+    "duration_seconds": 99.573407,
     "pages_discovered": 151,
     "pages_fetched": 151,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2026-12-21T04:59:46.236518",
+  "last_updated": "2026-12-21T14:47:55.088870",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",
