@@ -24,7 +24,7 @@ There are many different interfaces and apps you can use, including
 * [MetaMask](https://metamask.io/) (iOS, Android)
 * [Phantom](https://phantom.com/) (iOS, Android)
 * [Trust Wallet](https://trustwallet.com/) (iOS, Android)
-* [Borsa](https://borsa.xyz/) (web)&#x20;
+* [Borsa](http://app.borsa.cc/) (web)&#x20;
 * [Hyperdash](https://hyperdash.com/) (web)
 * [app.hyperliquid.xyz](https://app.hyperliquid.xyz/trade) (web)
 
