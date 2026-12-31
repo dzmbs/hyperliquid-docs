@@ -908,14 +908,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2026-12-31T05:51:59.396752",
-    "duration_seconds": 82.99566,
+    "completed_at": "2026-12-31T14:13:39.293219",
+    "duration_seconds": 93.934163,
     "pages_discovered": 151,
     "pages_fetched": 151,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2026-12-31T05:51:59.396768",
+  "last_updated": "2026-12-31T14:13:39.293237",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",
