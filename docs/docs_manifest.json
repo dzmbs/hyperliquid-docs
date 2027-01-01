@@ -15,8 +15,8 @@
     "about-hyperliquid/hyperliquid-101-for-non-crypto-audiences.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/hyperliquid-101-for-non-crypto-audiences",
       "md_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/hyperliquid-101-for-non-crypto-audiences.md",
-      "hash": "196feb566212e037955409ff03d6ee3ec87abf65f8e1201627c894db887406dd",
-      "last_updated": "2026-11-24T02:04:27.495084"
+      "hash": "62f40edfab04060822cbf5f622507c24aa65053f3e6647b124a2a88627577033",
+      "last_updated": "2027-01-01T17:13:51.848902"
     },
     "audits.md": {
       "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/audits",
@@ -908,14 +908,14 @@
     }
   },
   "fetch_metadata": {
-    "completed_at": "2027-01-01T06:15:08.505294",
-    "duration_seconds": 95.441749,
+    "completed_at": "2027-01-01T17:15:14.108643",
+    "duration_seconds": 85.333524,
     "pages_discovered": 151,
     "pages_fetched": 151,
     "pages_failed": 0,
     "failed_pages": []
   },
-  "last_updated": "2027-01-01T06:15:08.505310",
+  "last_updated": "2027-01-01T17:15:14.108680",
   "base_url": "https://raw.githubusercontent.com/dzmbs/hyperliquid-docs/main/docs/",
   "github_repository": "dzmbs/hyperliquid-docs",
   "github_ref": "main",
